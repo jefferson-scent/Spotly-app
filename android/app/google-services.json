@@ -1,0 +1,49 @@
+{
+  "project_info": {
+    "project_number": "698065852097",
+    "firebase_url": "https://easepark3-default-rtdb.firebaseio.com",
+    "project_id": "easepark3",
+    "storage_bucket": "easepark3.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:698065852097:android:145ef5bd23d1ba87f42640",
+        "android_client_info": {
+          "package_name": "com.example.easepark_fixed"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDuVTPmRcgzMKJxdaI21DvZbHNrRNmje4Y"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:698065852097:android:02f4f2e467516299f42640",
+        "android_client_info": {
+          "package_name": "com.example.spotly"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDuVTPmRcgzMKJxdaI21DvZbHNrRNmje4Y"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
